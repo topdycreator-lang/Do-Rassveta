@@ -23,3 +23,7 @@ work/
 *.pck
 *.aab
 *.avi
+director/
+*.blend[0-9]
+.cache/
+.venv/
